@@ -12,3 +12,4 @@
 
 - [Claude Code 스킬 작성 가이드 (요약)](claude-code/skills-guide.md)
 - [Claude Code 스킬 공식 문서 전문](claude-code/skills-official-docs.md)
+- [gstack 추천 사용법](claude-code/gstack-usage.md)
