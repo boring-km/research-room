@@ -7,3 +7,7 @@
 - 새로운 기술 및 프레임워크 리서치
 - 프로토타입 및 PoC(Proof of Concept) 구현
 - 개발 아이디어와 실험 결과 아카이빙
+
+## 목차
+
+- [Claude Code 스킬 작성 가이드](claude-code/skills-guide.md)
